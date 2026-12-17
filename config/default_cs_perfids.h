@@ -20,8 +20,8 @@
  * @file
  *   Specification for the CFS Checksum performance ids.
  */
-#ifndef CS_PERFIDS_H
-#define CS_PERFIDS_H
+#ifndef DEFAULT_CS_PERFIDS_H
+#define DEFAULT_CS_PERFIDS_H
 
 /**
  * \ingroup cfscsmissioncfg

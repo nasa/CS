@@ -12,6 +12,7 @@ set(CS_MISSION_CONFIG_FILE_LIST
   cs_msgdefs.h
   cs_msg.h
   cs_msgstruct.h
+  cs_perfids.h
   cs_tbldefs.h
   cs_tbl.h
   cs_topicid_values.h
